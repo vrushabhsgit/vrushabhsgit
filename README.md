@@ -1,2 +1,1 @@
-# Hi, I'm Vrushabh 👋
-
+Hi, I'm Vrushabh 👋
