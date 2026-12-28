@@ -1,5 +1,5 @@
 # Hi, I'm Vrushabh 👋
-## Building the right thing
+Building the right thing
 
 ## Projects
 
